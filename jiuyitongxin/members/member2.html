@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>轻轻亦卿卿 · 燕云全园恶人团</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&family=Ma+Shan+Zheng&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      background: #0c0c0e url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" fill="%230c0c0e"/><path d="M0,0 L100,100 M100,0 L0,100" stroke="%231a1a1d" stroke-width="0.2"/></svg>');
+      color: #d4b89e;
+      font-family: 'Noto Serif SC', serif;
+      line-height: 1.8;
+      min-height: 100vh;
+      position: relative;
+      padding: 0;
+    }
+    body::after {
+      content: "惡";
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      font-size: 100px;
+      color: rgba(193, 39, 45, 0.03);
+      font-family: "Ma Shan Zheng", cursive;
+      z-index: -1;
+      pointer-events: none;
+    }
+    .profile-container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 25px;
+      position: relative;
+    }
+    .profile-container::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 50px;
+      width: 60px;
+      height: calc(100% - 100px);
+      background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 300"><path d="M0,150 Q20,100 40,130 T80,110 L100,110 L100,300 L0,300 Z" fill="rgba(42,59,60,0.3)"/></svg>') no-repeat;
+      background-size: contain;
+      opacity: 0.6;
+    }
+    .avatar-frame {
+      text-align: center;
+      margin-bottom: 30px;
+      position: relative;
+      z-index: 2;
+    }
+    .avatar {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      border: 3px solid #2a3b3c;
+      background: #141618;
+      object-fit: cover;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    }
+    h1.name {
+      font-family: "Ma Shan Zheng", cursive;
+      font-size: 2.8em;
+      color: #c1272d;
+      margin: 15px 0 8px;
+      text-align: center;
+    }
+    .rank {
+      text-align: center;
+      color: #8a9b9c;
+      font-size: 1.1em;
+      margin-bottom: 30px;
+    }
+    .bio-section {
+      background: rgba(20, 22, 24, 0.7);
+      backdrop-filter: blur(4px);
+      border: 1px solid rgba(138, 155, 156, 0.2);
+      border-radius: 6px;
+      padding: 25px;
+      margin-bottom: 25px;
+    }
+    .bio-section h2 {
+      color: #c1272d;
+      font-size: 1.4em;
+      margin-top: 0;
+      border-bottom: 1px dashed #2a3b3c;
+      padding-bottom: 8px;
+    }
+    .info-grid {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 12px 20px;
+      margin: 15px 0;
+    }
+    .info-label {
+      color: #8a9b9c;
+      justify-self: start;
+    }
+    .info-value {
+      justify-self: start;
+      color: #d4b89e;
+    }
+    .tags {
+      margin-top: 15px;
+    }
+    .tag {
+      display: inline-block;
+      background: rgba(193, 39, 45, 0.15);
+      color: #c1272d;
+      border: 1px solid rgba(193, 39, 45, 0.3);
+      padding: 4px 12px;
+      border-radius: 14px;
+      font-size: 0.95em;
+      margin: 0 6px 6px 0;
+    }
+    .quote {
+      font-style: italic;
+      color: #b0a08e;
+      border-left: 3px solid #c1272d;
+      padding-left: 18px;
+      margin: 20px 0;
+    }
+    a.back-link {
+      display: inline-block;
+      color: #c1272d;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 20px;
+      position: relative;
+    }
+    a.back-link::after {
+      content: " ↩";
+    }
+    a.back-link:hover {
+      text-decoration: underline;
+    }
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      color: #5a6b6c;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <div class="profile-container">
+    <div class="avatar-frame">
+      < img class="avatar" src="https://via.placeholder.com/160/1a1a1d/d4b89e?text=轻" alt="轻轻亦卿卿">
+    </div>
+
+    <h1 class="name">轻轻亦卿卿</h1>
+    <div class="rank">二姐 · 笑面阎罗</div>
+
+    <div class="bio-section">
+      <h2>通缉档案</h2>
+      <div class="info-grid">
+        <div class="info-label">本名：</div>
+        <div class="info-value">——</div>
+        <div class="info-label">生辰：</div>
+        <div class="info-value">——</div>
+        <div class="info-label">籍贯：</div>
+        <div class="info-value">——</div>
+      </div>
+    </div>
+
+    <div class="bio-section">
+      <h2>狂言录</h2>
+      <p>“笑里藏刀，才是最高明的杀招。”</p >
+    </div>
+
+    <div class="bio-section">
+      <h2>恶名标签</h2>
+      <div class="tags">
+        <span class="tag">笑面阎罗</span>
+        <span class="tag">千面狐</span>
+        <span class="tag">毒舌美人</span>
+      </div>
+    </div>
+
+    <div class="bio-section">
+      <h2>自述</h2>
+      <div class="quote">
+        “世人说我心狠？呵，不过是看透了虚情假意罢了。”
+      </div>
+      <p>
+        我笑，不代表我开心；我温柔，不代表我好欺。
+        入我恶人团者，敬我如姐，我护你如命；
+        若敢背叛……那就笑着送你下地狱。
+      </p >
+    </div>
+
+    <a href=" " class="back-link">返回恶人堂</a >
+
+    <footer>
+      燕云全园恶人团 · 通缉编号：JY-002
+    </footer>
+  </div>
+</body>
+</html>
